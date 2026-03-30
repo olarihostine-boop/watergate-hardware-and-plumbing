@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="referrer" content="no-referrer">
-    <title>Watergate Hardware and Plumbing Services | Hardware & Plumbing in Nairobi, Kenya</title>
+    <title>Wategate Hardware and Plumbing Services | Hardware & Plumbing in Nairobi, Kenya</title>
     <meta name="description" content="Watergate Hardware and Plumbing Services – your trusted hardware supplier and plumber in Nairobi, Kenya. Quality tools, expert repairs, bathroom installations, and piping.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
