@@ -43,6 +43,11 @@ if (contactForm) {
         } finally {
             submitBtn.textContent = 'Send Message';
             submitBtn.disabled = false;
+            
+            // Clear the alert message after 5 seconds
+            setTimeout(() => {
+                formResponse.innerHTML = '';
+            }, 5000);
         }
     });
 }
